@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="no">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Orðakaffi ☕ – lær islandsk</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Orðakaffi <span class="kopp">☕</span></h1>
+        <p class="undertittel">
+          Velkommen til kaféen der nordmenn lærer islandsk – ett ord om gangen.
+        </p>
+      </header>
+
+      <!-- Kortet: norsk på forsiden, islandsk på baksiden. Klikk for å snu. -->
+      <div class="kort" id="kort" title="Klikk for å snu kortet">
+        <div class="kort-indre">
+          <div class="flate forside">
+            <span class="merkelapp">norsk</span>
+            <p class="ord" id="norsk"></p>
+            <span class="kategori" id="kategori"></span>
+            <span class="snuhint">klikk for å snu</span>
+          </div>
+          <div class="flate bakside">
+            <span class="merkelapp">íslenska</span>
+            <p class="ord" id="islandsk"></p>
+            <span class="snuhint">klikk for å snu tilbake</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="knapperad">
+        <button id="nytt-ord">Nytt tilfeldig ord 🎲</button>
+        <!-- Her er det god plass til flere knapper ... -->
+      </div>
+
+      <footer>
+        <p>Bygd på én dag, med AI som kodepartner. Dagens oppdrag ligger i <code>TASKS.md</code>.</p>
+      </footer>
+    </main>
+
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,45 @@
+[
+  { "no": "kaffe", "is": "kaffi", "kategori": "kafé" },
+  { "no": "melk", "is": "mjólk", "kategori": "kafé" },
+  { "no": "te", "is": "te", "kategori": "kafé" },
+  { "no": "brød", "is": "brauð", "kategori": "kafé" },
+  { "no": "ost", "is": "ostur", "kategori": "kafé" },
+  { "no": "kake", "is": "kaka", "kategori": "kafé" },
+  { "no": "sjokolade", "is": "súkkulaði", "kategori": "kafé" },
+  { "no": "vann", "is": "vatn", "kategori": "kafé" },
+
+  { "no": "hund", "is": "hundur", "kategori": "dyr" },
+  { "no": "katt", "is": "köttur", "kategori": "dyr" },
+  { "no": "hest", "is": "hestur", "kategori": "dyr" },
+  { "no": "fisk", "is": "fiskur", "kategori": "dyr" },
+  { "no": "fugl", "is": "fugl", "kategori": "dyr" },
+  { "no": "sau", "is": "kind", "kategori": "dyr" },
+
+  { "no": "fjell", "is": "fjall", "kategori": "natur" },
+  { "no": "foss", "is": "foss", "kategori": "natur" },
+  { "no": "isbre", "is": "jökull", "kategori": "natur" },
+  { "no": "øy", "is": "eyja", "kategori": "natur" },
+  { "no": "sol", "is": "sól", "kategori": "natur" },
+  { "no": "måne", "is": "tungl", "kategori": "natur" },
+  { "no": "snø", "is": "snjór", "kategori": "natur" },
+  { "no": "regn", "is": "rigning", "kategori": "natur" },
+
+  { "no": "mamma", "is": "mamma", "kategori": "familie" },
+  { "no": "pappa", "is": "pabbi", "kategori": "familie" },
+  { "no": "søster", "is": "systir", "kategori": "familie" },
+  { "no": "bror", "is": "bróðir", "kategori": "familie" },
+  { "no": "bestemor", "is": "amma", "kategori": "familie" },
+  { "no": "bestefar", "is": "afi", "kategori": "familie" },
+
+  { "no": "hei", "is": "halló", "kategori": "småord" },
+  { "no": "ha det", "is": "bless", "kategori": "småord" },
+  { "no": "takk", "is": "takk", "kategori": "småord" },
+  { "no": "ja", "is": "já", "kategori": "småord" },
+  { "no": "nei", "is": "nei", "kategori": "småord" },
+  { "no": "god dag", "is": "góðan daginn", "kategori": "småord" },
+  { "no": "venn", "is": "vinur", "kategori": "småord" },
+  { "no": "hva", "is": "hvað", "kategori": "småord" },
+
+  { "no": "alv", "is": "álfur", "kategori": "vesener" },
+  { "no": "troll", "is": "tröll", "kategori": "vesener" }
+]

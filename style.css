@@ -1,0 +1,169 @@
+/* ☕ Orðakaffi – utseendet
+   Fargene under er bare et forslag. Oppdrag 0: gjør dem til dine! */
+
+:root {
+  --natt: #0c1f3d; /* islandsk vinternatt */
+  --natt-lys: #1d3f6e;
+  --nordlys: #57d9a3; /* et lite hint av nordlys */
+  --kort-krem: #fbf3e4; /* kremfarget kafékort */
+  --blekk: #27303f; /* tekst på kortet */
+  --rod: #d72f3f; /* islandsk flaggrød */
+  --tekst-lys: #eef3fb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  font-family: "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  color: var(--tekst-lys);
+  background:
+    radial-gradient(60rem 30rem at 80% -10%, rgba(87, 217, 163, 0.18), transparent 60%),
+    linear-gradient(180deg, var(--natt) 0%, var(--natt-lys) 100%);
+}
+
+main {
+  width: min(34rem, 92vw);
+  padding: 2.5rem 0 2rem;
+  text-align: center;
+}
+
+h1 {
+  margin: 0;
+  font-size: 2.6rem;
+  letter-spacing: 0.04em;
+}
+
+.kopp {
+  display: inline-block;
+}
+
+.undertittel {
+  margin: 0.4rem 0 2rem;
+  opacity: 0.8;
+}
+
+/* --- Kortet (3D-flipp) ----------------------------------------- */
+
+.kort {
+  perspective: 1000px; /* gir dybde til snu-animasjonen */
+  cursor: pointer;
+  height: 15rem;
+}
+
+.kort-indre {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform 0.5s ease;
+}
+
+.kort.snudd .kort-indre {
+  transform: rotateY(180deg);
+}
+
+.flate {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  border-radius: 1.1rem;
+  background: var(--kort-krem);
+  color: var(--blekk);
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.35);
+}
+
+.bakside {
+  transform: rotateY(180deg);
+  border-top: 6px solid var(--rod); /* en liten hilsen til det islandske flagget */
+}
+
+.merkelapp {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.22em;
+  opacity: 0.55;
+}
+
+.ord {
+  margin: 0;
+  font-size: 2.4rem;
+  font-weight: 700;
+}
+
+.kategori {
+  font-size: 0.85rem;
+  background: rgba(39, 48, 63, 0.08);
+  padding: 0.2rem 0.7rem;
+  border-radius: 999px;
+}
+
+.snuhint {
+  position: absolute;
+  bottom: 0.8rem;
+  font-size: 0.75rem;
+  opacity: 0.45;
+}
+
+/* --- Knapper ----------------------------------------------------- */
+
+.knapperad {
+  margin-top: 1.6rem;
+  display: flex;
+  gap: 0.7rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+button {
+  font: inherit;
+  font-weight: 600;
+  color: #fff;
+  background: var(--rod);
+  border: none;
+  border-radius: 0.7rem;
+  padding: 0.75rem 1.4rem;
+  cursor: pointer;
+  transition: transform 0.12s ease, filter 0.12s ease;
+}
+
+button:hover {
+  filter: brightness(1.1);
+  transform: translateY(-1px);
+}
+
+button:focus-visible,
+.kort:focus-visible {
+  outline: 3px solid var(--nordlys);
+  outline-offset: 3px;
+}
+
+footer {
+  margin-top: 2.2rem;
+  font-size: 0.85rem;
+  opacity: 0.6;
+}
+
+code {
+  background: rgba(255, 255, 255, 0.12);
+  padding: 0.1rem 0.4rem;
+  border-radius: 0.3rem;
+}
+
+/* Respekter folk som har slått av animasjoner */
+@media (prefers-reduced-motion: reduce) {
+  .kort-indre,
+  button {
+    transition: none;
+  }
+}
